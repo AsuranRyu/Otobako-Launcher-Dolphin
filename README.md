@@ -1,4 +1,4 @@
-# Otobako Launcher By Asuran
+# Otobako Launcher
 
 Launcher portátil en C# (WinForms) diseñado para gestionar y ejecutar **Rock Band 3 Enhanced** y **Rock Band 2** en **Dolphin Emulator (Windows)** sin necesidad de configurar rutas ni parámetros manualmente.
 
